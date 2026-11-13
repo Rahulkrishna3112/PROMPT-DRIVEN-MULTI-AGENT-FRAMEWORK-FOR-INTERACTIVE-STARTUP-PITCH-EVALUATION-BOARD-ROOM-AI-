@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+
+.idea/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+build/
+chroma_db/
+*.log
+.DS_Store
+
+sessions.json

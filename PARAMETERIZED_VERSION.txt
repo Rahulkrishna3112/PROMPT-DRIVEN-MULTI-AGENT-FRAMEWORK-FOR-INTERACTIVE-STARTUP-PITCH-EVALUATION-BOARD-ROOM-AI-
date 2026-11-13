@@ -1,0 +1,9 @@
+Boardroom AI - Parameterized Evaluation Complete Package
+
+Verified changes:
+- Backend evaluates 8 parameters.
+- Investment Readiness is calculated deterministically with predefined weights.
+- Investment decision thresholds: >=70 INVEST; >=50 NEEDS FURTHER VALIDATION; otherwise NOT INVEST.
+- Frontend displays all 8 parameters, Investment Readiness, decision, evidence, strengths, risks, recommendations and final verdict.
+- Original prompt files and original frontend CSS/index files are restored.
+- No API keys or .env secrets are included.
